@@ -11,4 +11,5 @@ urlpatterns = [
     path('buscar-api/', views.buscar_livro_api, name='buscar_livro_api'),
     path('cadastrar-via-api/', views.cadastrar_via_api, name='cadastrar_via_api'),
     path('devolver/<int:emprestimo_id>/', views.devolver_livro, name='devolver_livro'),
+    path('buscar-livro/', views.buscar_livro_api, name='buscar_livro'),
 ]
